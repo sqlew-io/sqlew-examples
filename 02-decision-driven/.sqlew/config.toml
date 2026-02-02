@@ -1,0 +1,6 @@
+[storage]
+type = "sqlite"
+path = ".sqlew/sqlew.db"
+
+[project]
+name = "sqlew-examples-02"

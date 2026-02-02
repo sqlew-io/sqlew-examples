@@ -1,0 +1,9 @@
+[storage]
+type = "sqlite"
+path = ".sqlew/sqlew.db"
+
+[hooks]
+enabled = true
+
+[project]
+name = "sqlew-examples-04"
